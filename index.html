@@ -1,0 +1,35 @@
+
+  </div>
+</section><section id="contact">
+  <h2 class="title">Hubungi <span>Kami</span></h2>  <div class="contact-box"><input type="text" placeholder="Nama Anda">
+<input type="email" placeholder="Email Anda">
+<textarea rows="5" placeholder="Tulis pesan..."></textarea>
+
+<button onclick="window.open('https://wa.me/6283110115648','_blank')">Chat WhatsApp 0831-1011-5648</button>
+
+  </div>
+</section><a href="https://wa.me/6283110115648" class="whatsapp" target="_blank">
+  ☎
+</a><footer>
+  © 2026 Luna Store - Website Bisnis Modern Indonesia
+</footer><script>
+  const boxes = document.querySelectorAll('.service-box,.stat-box,.portfolio-box');
+
+  window.addEventListener('scroll',()=>{
+    boxes.forEach(box=>{
+      const top = box.getBoundingClientRect().top;
+
+      if(top < window.innerHeight - 100){
+        box.style.opacity='1';
+        box.style.transform='translateY(0px)';
+      }
+    })
+  })
+
+  boxes.forEach(box=>{
+    box.style.opacity='0';
+    box.style.transform='translateY(40px)';
+    box.style.transition='0.7s';
+  })
+</script></body>
+</html>
